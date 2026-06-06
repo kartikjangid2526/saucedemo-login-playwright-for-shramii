@@ -1,0 +1,46 @@
+{
+  "validUser": {
+    "firstName": "Kartik",
+    "lastName": "Jangid",
+    "email": "kartikjangid1000gmail.com",
+    "telephone": "9557835619",
+    "password": "Test@123"
+  },
+  "OrangeHRM": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "test_data": [
+    { "username": "Admin", "password": "admin123" },
+    { "username": "TestUser1", "password": "password123" },
+    { "username": "TestUser2", "password": "password123" },
+    { "username": "TestUser3", "password": "password123" },
+    { "username": "User_4", "password": "password123" },
+    { "username": "User_5", "password": "password123" },
+    { "username": "User_6", "password": "password123" },
+    { "username": "User_7", "password": "password123" },
+    { "username": "User_8", "password": "password123" },
+    { "username": "User_9", "password": "password123" },
+    { "username": "User_10", "password": "password123" },
+    { "username": "User_11", "password": "password123" },
+    { "username": "User_12", "password": "password123" },
+    { "username": "User_13", "password": "password123" },
+    { "username": "User_14", "password": "password123" },
+    { "username": "User_15", "password": "password123" },
+    { "username": "User_16", "password": "password123" },
+    { "username": "User_17", "password": "password123" },
+    { "username": "User_18", "password": "password123" },
+    { "username": "User_19", "password": "password123" },
+    { "username": "User_20", "password": "password123" },
+    { "username": "User_21", "password": "password123" },
+    { "username": "User_22", "password": "password123" },
+    { "username": "User_23", "password": "password123" },
+    { "username": "User_24", "password": "password123" },
+    { "username": "User_25", "password": "password123" },
+    { "username": "User_26", "password": "password123" },
+    { "username": "User_27", "password": "password123" },
+    { "username": "User_28", "password": "password123" },
+    { "username": "User_29", "password": "password123" },
+    { "username": "User_30", "password": "password123" }
+  ]
+}

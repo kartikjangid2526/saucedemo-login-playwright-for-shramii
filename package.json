@@ -1,0 +1,25 @@
+{
+  "name": "newprojectforinterviewinplaywright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.5.0",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22.15.21",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.3.3"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "google-spreadsheet": "^5.0.2",
+    "ts-node": "^10.9.2"
+  }
+}
