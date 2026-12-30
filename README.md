@@ -9,11 +9,11 @@ Automated login tests for Sauce Demo using Playwright and TypeScript.
 
 ## How to Run
 ```bash
-git clone [https://github.com/kartikjangid2526/saucedemo-login-playwright-for-shrami.git](https://github.com/kartikjangid2526/saucedemo-login-playwright-for-shrami.git)
-cd saucedemo-login-playwright-for-shrami
+git clone [https://github.com/kartikjangid2526/saucedemo-login-playwright-for-shramii.git](https://github.com/kartikjangid2526/saucedemo-login-playwright-for-shramii.git)
+cd saucedemo-login-playwright-for-shramii
 npm install
 npx playwright install
 npx playwright test tests/shramiiLogin.spec.ts
 ```
 
-> Note: This repository also contains other Playwright practice files, so please run `tests/shramiiLogin.spec.ts` using the command above.
+> Note: This repository also contains other Playwright practice files, so please run `tests/shramiiLogin.spec.ts` using the command above.  
