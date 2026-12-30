@@ -1,5 +1,5 @@
 import { test } from '@playwright/test';
-import { AlertAcceptPage } from '../pages/AlertAcceptPage.spec';
+import { AlertAcceptPage } from '../pages/AlertAcceptPage';
 
 test.describe('Alert Accept Test', () => {
 

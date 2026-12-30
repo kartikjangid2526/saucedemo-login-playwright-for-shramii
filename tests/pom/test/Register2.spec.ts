@@ -1,6 +1,6 @@
 import {test} from '@playwright/test'
-import { Register2 } from '../pages/Register2.spec';
-import logindata2 from '../test-data2/logindata2.json'; 
+import { Register2 } from '../pages/Register2';
+import logindata2 from '../../practice2/test-data2/logindata2.json';
 
 const emailWithTimestamp = `kartik_${Date.now()}@test.com`;
 test.describe('Register2', ()=>{

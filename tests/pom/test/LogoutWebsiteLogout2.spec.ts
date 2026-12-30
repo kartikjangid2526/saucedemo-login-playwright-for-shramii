@@ -1,6 +1,6 @@
 import {test,} from '@playwright/test';
-import { logoutWebsitePage } from '../pages/LogoutWebsitePage_2.spec';
-import  {loginFunctionlity} from '../pages/loginFunctionliltyPage.spec';
+import { logoutWebsitePage } from '../pages/LogoutWebsitePage_2';
+import  {loginFunctionlity} from '../pages/loginFunctionliltyPage';
 import loginData from '../test-data/loginData.json';
 
 test.describe('Logout Functionality Tests', () => {

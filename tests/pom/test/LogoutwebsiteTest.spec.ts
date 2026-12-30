@@ -1,6 +1,6 @@
 import {test} from '@playwright/test';
-import { logourtWebsitePage } from '../pages/LogoutWebsitePage.spec';
-import { LoginPage } from './../pages/loginPage.spec';
+import { logourtWebsitePage } from '../pages/LogoutWebsitePage';
+import { LoginPage } from './../pages/loginPage';
 
 test.describe('login dunctionality test', async ()=>{
     test.beforeEach(async ({ page }) => {

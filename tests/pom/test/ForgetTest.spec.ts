@@ -1,5 +1,5 @@
 import { test } from '@playwright/test';
-import { Forgetpage } from '../pages/ForgetPage.spec';
+import { Forgetpage } from '../pages/ForgetPage';
 import loginData from '../test-data/loginData.json';    
 
 test.describe("forget password functionality", () => {

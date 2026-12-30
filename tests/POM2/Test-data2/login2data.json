@@ -1,0 +1,20 @@
+{
+    "Login2data": {
+        "username": "testuser",
+        "Emailname": "test@gmail.com"
+    },
+    "$schema_login":{
+        "username": "standard_user",
+        "password": "secret_sauce"
+    } ,
+
+    "Search Items": {
+        "searchItem": "Sleeveless Dress",
+        "searchItem2": "Blue Top",
+        "searchItem3": "Sleeveless Dress",
+        "searchItem4": "Blue Top",
+        "searchItem5": "Sleeveless Dress",
+        "searchItem6": "Blue Top"
+
+    }   
+}

@@ -1,6 +1,6 @@
 import {test} from '@playwright/test';
-import { AddUserOrangeHRM } from '../pages/AddUserOrangeHRMPage.spec';
-import { loginOrangePage } from '../pages/loginOrangePage.spec';
+import { AddUserOrangeHRM } from '../pages/AddUserOrangeHRMPage';
+import { loginOrangePage } from '../pages/loginOrangePage';
 import loginData from '../test-data/loginData.json';
 
 test.describe("Add user in orange hrm website", () => {

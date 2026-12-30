@@ -12,7 +12,7 @@ constructor(page:Page){
 
     async click_On_MyAccountLink(){
         await this.page.click(this.MyaccountLink);
-    }
+    }   
     async click_On_LoginIcon(){
         await this.page.click(this.LoginIcon);
     }   

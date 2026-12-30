@@ -1,9 +1,10 @@
 import {test} from '@playwright/test';
 
-test('get by role locator', async ({page})=>{
-    await page.goto("https://demowebshop.tricentis.com/")
-    await page.locator(`//a[normalize-space()='$25 Virtual Gift Card']`).click();
-    // page.waitForTimeout(2000);
+test("GetByRole Test Suite", async ({ page }) => {
+    await page.goto('https://www.saucedemo.com/')
+    await page.getByPlaceholder('Username').fill('standard_user')
+    await page.getByPlaceholder('Password').fill('secret_sauce')
 
-            
+    await page.getByRole('button', {name : 'Login'}).click(),
+    await page.waitForTimeout(10000)
 })

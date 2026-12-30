@@ -1,5 +1,5 @@
 import {test} from '@playwright/test';
-import { LoginPage2 } from '../pages/LoginPage2.spec';
+import { LoginPage2 } from '../pages/LoginPage2';
 import loginData from '../test-data/loginData.json';
 
 test.describe('login test', async ()=>{

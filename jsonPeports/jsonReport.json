@@ -1,7 +1,7 @@
 {
   "config": {
-    "configFile": "D:\\NewProjectForInterviewInPlaywright\\playwright.config.ts",
-    "rootDir": "D:/NewProjectForInterviewInPlaywright/tests",
+    "configFile": "E:\\NewProjectForInterviewInPlaywright\\playwright.config.ts",
+    "rootDir": "E:/NewProjectForInterviewInPlaywright/tests",
     "forbidOnly": false,
     "fullyParallel": true,
     "globalSetup": null,
@@ -11,20 +11,20 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 6
+      "actualWorkers": 3
     },
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "D:/NewProjectForInterviewInPlaywright/test-results",
+        "outputDir": "E:/NewProjectForInterviewInPlaywright/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 6
+          "actualWorkers": 3
         },
         "id": "chromium",
         "name": "chromium",
-        "testDir": "D:/NewProjectForInterviewInPlaywright/tests",
+        "testDir": "E:/NewProjectForInterviewInPlaywright/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -66,1094 +66,132 @@
   },
   "suites": [
     {
-      "title": "practice2\\balkData\\Balkdata.spec.ts",
-      "file": "practice2/balkData/Balkdata.spec.ts",
+      "title": "pratice4\\home_page_Check.spec.ts",
+      "file": "pratice4/home_page_Check.spec.ts",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "login test with bulk data : Admin",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Sauce Demo Login Tests",
+          "file": "pratice4/home_page_Check.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "1. standard_user logs in successfully",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 62,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 15717,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:05.833Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-b4f1c2d200419ce8c1ae",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : TestUser1",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 63,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 16044,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:05.835Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-dbb6f6e4898d4d14fc79",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : TestUser2",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 64,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 19389,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:05.807Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-1ca1a58299c46a697276",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : TestUser3",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 65,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 20403,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:05.825Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-b403a5bd95e997a1e400",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_4",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 66,
-                  "parallelIndex": 4,
-                  "status": "passed",
-                  "duration": 18517,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:05.925Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-fa0d2b1129ede1fe9481",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_5",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 67,
-                  "parallelIndex": 5,
-                  "status": "passed",
-                  "duration": 18368,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:05.885Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-ecf53169d9ffcf6e0258",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_6",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 62,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 17470,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:22.585Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-485bee01af585f0e0c73",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_7",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 63,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 14142,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:23.060Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-da2972e64fa08180ccf7",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_8",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 67,
-                  "parallelIndex": 5,
-                  "status": "passed",
-                  "duration": 16496,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:25.430Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-149ba8502aa86f871634",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_9",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 66,
-                  "parallelIndex": 4,
-                  "status": "passed",
-                  "duration": 18053,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:25.641Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-1db82e80727f469457e1",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_10",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 64,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 14206,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:25.976Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-28eabe2b782c841fbcc9",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_11",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 65,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 15076,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:27.514Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-4ad2bf948927e68cb97b",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_12",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 63,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 13603,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:37.364Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-9416385a21f38b1c50e9",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_13",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 62,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 14765,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:40.161Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-a9bd1f37d16f477c324e",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_14",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 64,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 13419,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:40.274Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-76422b7a6aa1afd6a6da",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_15",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 67,
-                  "parallelIndex": 5,
-                  "status": "passed",
-                  "duration": 14941,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:42.002Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-e6f7e4e9d5e758f11f0d",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_16",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 65,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 9635,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:42.649Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-976dcaff3d0ac1320b39",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_17",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 66,
-                  "parallelIndex": 4,
-                  "status": "passed",
-                  "duration": 12091,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:43.769Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-2b8b25a54e795c743be5",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_18",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 63,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 22755,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:51.060Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-39c5ebcdb836111dfee1",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_19",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 65,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 13505,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:52.357Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-00ead94577578d1f9e91",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_20",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 64,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 23374,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:53.792Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-6d804412c00a37fa99b3",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_21",
-          "ok": false,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 62,
-                  "parallelIndex": 0,
-                  "status": "timedOut",
-                  "duration": 36031,
-                  "error": {
-                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                  },
-                  "errors": [
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
                     {
-                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5490,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T06:58:48.309Z",
+                      "annotations": [],
+                      "attachments": []
                     }
                   ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:55.009Z",
+                  "status": "expected"
+                }
+              ],
+              "id": "012fed584372ee9f8ac6-60c257becf159579b3af",
+              "file": "pratice4/home_page_Check.spec.ts",
+              "line": 8,
+              "column": 9
+            },
+            {
+              "title": "2. locked_out_user is refused with error message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": [
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
                     {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "D:\\NewProjectForInterviewInPlaywright\\test-results\\practice2-balkData-Balkdat-e1901-test-with-bulk-data-User-21-chromium\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "D:\\NewProjectForInterviewInPlaywright\\test-results\\practice2-balkData-Balkdat-e1901-test-with-bulk-data-User-21-chromium\\video.webm"
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4829,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T06:58:48.296Z",
+                      "annotations": [],
+                      "attachments": []
                     }
-                  ]
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "unexpected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-779e7c9614d6ce885318",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_22",
-          "ok": true,
-          "tags": [],
-          "tests": [
+              "id": "012fed584372ee9f8ac6-24738ff8cd3981973ff9",
+              "file": "pratice4/home_page_Check.spec.ts",
+              "line": 17,
+              "column": 9
+            },
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "3. wrong password is refused with error message",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 66,
-                  "parallelIndex": 4,
-                  "status": "passed",
-                  "duration": 14724,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:55.928Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": []
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 4821,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-30T06:58:48.348Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "012fed584372ee9f8ac6-8332db340f83d623d40c",
+              "file": "pratice4/home_page_Check.spec.ts",
+              "line": 29,
+              "column": 9
             }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-7523da9278811295452f",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_23",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 67,
-                  "parallelIndex": 5,
-                  "status": "passed",
-                  "duration": 11283,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:19:57.012Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-741ca11fd89d2dbd1b4e",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_24",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 65,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 10527,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:20:05.933Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-72e6963ef583fa6455e6",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_25",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 67,
-                  "parallelIndex": 5,
-                  "status": "passed",
-                  "duration": 9901,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:20:08.364Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-2fe7dc530b90557ef56a",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_26",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 66,
-                  "parallelIndex": 4,
-                  "status": "passed",
-                  "duration": 15619,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:20:10.698Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-638db82904ecebd61346",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_27",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 63,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 11467,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:20:13.883Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-8c01fca961a2dba7aac9",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_28",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 65,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 14162,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:20:16.531Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-fbccb88bf288823b7c75",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_29",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 64,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 10145,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:20:17.215Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-14a652a21215c6cd1173",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
-        },
-        {
-          "title": "login test with bulk data : User_30",
-          "ok": true,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 67,
-                  "parallelIndex": 5,
-                  "status": "passed",
-                  "duration": 17156,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-03-16T18:20:18.356Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
-            }
-          ],
-          "id": "16e0c1a0675eb8bc47e4-fea5c920ead0076a4fa3",
-          "file": "practice2/balkData/Balkdata.spec.ts",
-          "line": 6,
-          "column": 9
+          ]
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-03-16T18:18:58.124Z",
-    "duration": 97950.3620000002,
-    "expected": 30,
+    "startTime": "2026-12-30T06:58:41.330Z",
+    "duration": 18892.83799999999,
+    "expected": 3,
     "skipped": 0,
-    "unexpected": 1,
+    "unexpected": 0,
     "flaky": 0
   }
 }

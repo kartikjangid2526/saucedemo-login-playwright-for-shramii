@@ -1,5 +1,5 @@
 import {test} from '@playwright/test';
-import { RegisterPage1 } from '../pages/RegisterPage1.spec.ts';
+import { RegisterPage1 } from '../pages/RegisterPage1';
 import registerData from '../test-data/registerData.json';
 const emailWithTimestamp = `kartik_${Date.now()}@test.com`;
 

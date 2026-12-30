@@ -1,5 +1,5 @@
 import { test } from '@playwright/test';
-import { AlertAcceptPage } from '../pages/pagehandle1page.spec';
+import { AlertAcceptPage } from '../pages/pagehandle1page';
 
 test.describe('Page Handle Test Suite', () => {
 

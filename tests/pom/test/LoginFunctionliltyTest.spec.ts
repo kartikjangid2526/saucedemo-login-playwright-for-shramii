@@ -1,5 +1,5 @@
 import {test} from '@playwright/test';
-import { loginFunctionlity } from '../pages/loginFunctionliltyPage.spec';
+import { loginFunctionlity } from '../pages/loginFunctionliltyPage';
 import loginData from '../test-data/loginData.json';
 
 test.describe('Login Functionality Tests', () => {

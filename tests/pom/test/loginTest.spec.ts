@@ -1,7 +1,7 @@
 import { test } from '@playwright/test';
-import { LoginPage } from '../pages/loginPage.spec';
+import { LoginPage } from '../pages/loginPage';
 import loginData from '../test-data/loginData.json';
-import { Forgetpage } from '../pages/ForgetPage.spec';
+import { Forgetpage } from '../pages/ForgetPage';
 
 test.describe('Invalid login test', () => {
   

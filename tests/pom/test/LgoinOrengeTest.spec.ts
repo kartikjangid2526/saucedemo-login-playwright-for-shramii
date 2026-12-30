@@ -1,5 +1,5 @@
 import {test} from "@playwright/test";
-import { loginOrangePage } from "../pages/loginOrangePage.spec";
+import { loginOrangePage } from "../pages/loginOrangePage";
 import loginData from "../test-data/loginData.json"
 
 test.describe("login the orange hrm wesbite ", async ()=>{
